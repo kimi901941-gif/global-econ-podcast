@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>全球經濟 Podcast</title>
+    <link>https://muse.ai/podcasts/feed/1378829118644346/cf32e1a9-5338-42ae-ba9a-c51447a89218</link>
+    <description>每週聊全球經濟：總體經濟、股市、債券、匯率，由 Muse 與 Alex 主持。</description>
+    <language>zh-TW</language>
+    <copyright>© 2026 Kimi Chen</copyright>
+    <itunes:author>Muse and Alex</itunes:author>
+    <itunes:category text="Business">
+      <itunes:category text="Investing" />
+    </itunes:category>
+    <itunes:owner>
+      <itunes:name>Kimi Chen</itunes:name>
+      <itunes:email>luiann.tw@yahoo.com.tw</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://kimi.github.io/global-econ-podcast/cover.png" />
+    <itunes:explicit>no</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <item>
+      <title>升息之後：通膨降了，股市為什麼還跌？</title>
+      <description>Muse 和 Alex 聊聯準會十二月升息、通膨數據與全球市場反應：股市、債券與美元怎麼重新定價。</description>
+      <enclosure url="https://muse.ai/podcasts/media/1378829118644346/cf32e1a9-5338-42ae-ba9a-c51447a89218/ep-d08121a6-e43c-490a-ad64-8e49dcbb0d4e.mp3" length="3508350" type="audio/mpeg" />
+      <guid isPermaLink="false">34552cd9-6190-4d1d-80d9-f6cd1f4b5f60</guid>
+      <pubDate>Fri, 11 Dec 2026 15:54:52 GMT</pubDate>
+      <itunes:duration>218</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+  </channel>
+</rss>
